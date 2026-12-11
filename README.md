@@ -1,6 +1,5 @@
 -Yapay Zeka araçları kullanarak web sitesi, mobil uygulama yapımı üzerinde çalışmalar sürdürüyorum. Ana hedefim yapay zekayı dünya üzerinde işlevli şekilde entegre ederek kolaylıklar sağlayabilmek.
 --------------------------------------------------------------------------------------------------------------------------------------------------------------------
--
 -Malatya Güzel Sanatlar Lisesi Müzik bölümünü 2022 yılında bitirdim, halk merkezinde piyano dersleri verdim.
 -Alanya`da uzun bir süre turistlik işletme yönettim, satış-pazarlama ve gelir-gider sorumluluklarını üstlendim. Farklı dillerden insanları tanıyıp farklı dillerde satış yapabilmeyi öğrendim.
 - e-ticaret Shopify Dropshipping alanında deneyimlerim oldu.
