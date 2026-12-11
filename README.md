@@ -1,4 +1,28 @@
- Cursor ve Claude ile web sitesi, mobil uygulama yapımı üzerinde çalışmalar sürdürüyorum. Ana hedefim yapay zekayı dünya üzerinde işlevli şekilde entegre ederek kolaylıklar sağlayabilmek. 
- Bartın Üniversitesi Yapay Zeka Operatörüğü 1.sınıf öğrencisi olarak çalışlmalarımı sürdürüyorum.
+-Yapay Zeka araçları kullanarak web sitesi, mobil uygulama yapımı üzerinde çalışmalar sürdürüyorum. Ana hedefim yapay zekayı dünya üzerinde işlevli şekilde entegre ederek kolaylıklar sağlayabilmek.
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------
+-Malatya Güzel Sanatlar Lisesi Müzik bölümünü 2022 yılında bitirdim, halk merkezinde piyano dersleri verdim.
+-Alanya`da uzun bir süre turistlik işletme yönettim, satış-pazarlama ve gelir-gider sorumluluklarını üstlendim. Farklı dillerden insanları tanıyıp farklı dillerde satış yapabilmeyi öğrendim.
+- e-ticaret Shopify Dropshipping alanında deneyimlerim oldu.
+- Binance ve Bybit uygulamalarında kripto işlemleriyle ilgili yatırımlar sağlıyorum zaman skalasında deneyimlerim olasılıksal olarak doğrulayıcı yönünde.
+- Etsy satışlarında yeni girişim aşamasındayım, yurt dışı satış alanında öğrenimlerim gelişiyor.
+- Bartın Üniversitesi Yapay Zeka Operatörlüğü 1.sınıf öğrencisiyim.
+- Finansal ve sağlık alanlarında Yapay Zeka destekli işlevli araçlar yapmayı ve pazarlamayı planlıyorum.
+- Antikor Mühendisliği Uluslararası 2 dilde Sertifikam var ( Antikor yapısı- Antijenin tanınması ve bunları bilgisayar destekli modelleme ile yapımında, Rekombinant üretim,saflaştırma ve kalite kontrolü kapsamında vaka çalışmasını sağlayabiliyorum.
+- ücretsiz Quantum mekaniği ve dolanıklığı alanında sertifikam var kitap ve makalelerle araştırmalar yapıyorum.
+- Nörobilim alanında çalışmalar yapmayı hedefliyorum ve 2.üniversite olarak tıp alanında ilerlemeyi planlıyorum.
+- Yapay Zeka Operatörlüğü bölümündeki hedefim girişmciliğimi doğru rotada derinleştirebilmek ve kazanç sağlayabilmek. Bu okul bana hangi girişimde derinleşmem gerektiği konusunda fikirlerimi netleştiriyor.
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------
+Hobilerim
+- Alkol çözeltisi-saf su karışımlarıyla farklı her tonda parfüm yapımı sevdiğim hobiler arasında
+- Lightroom photoshop fotoğraf uygulamasıyla manzara fotoğrafları çekimi ve düzenlemesi yıllardır kendimi profesyonelleştirdiğim konudur.
+- Tuval boyamada sergilere katıldım, resim hobilerim arasında
+- Para yönetiminde, yatırım alanlarında ailemin eğitti hayat felsefesi benim için hobi oldu
+- İslami ilimler ve bilimsel verilerin paralelliğinde derinleşebilmek kitap yazabilmek ve bu yönde yapay zeka destekli projeler yürütmek yapılacaklar sırasında.
+- 
+- 
+- 
+- 
+- 
+
 
  
