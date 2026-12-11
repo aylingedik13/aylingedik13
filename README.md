@@ -7,19 +7,20 @@
 - Binance ve Bybit uygulamalarında kripto işlemleriyle ilgili yatırımlar sağlıyorum zaman skalasında deneyimlerim olasılıksal olarak doğrulayıcı yönünde.
 - Etsy satışlarında yeni girişim aşamasındayım, yurt dışı satış alanında öğrenimlerim gelişiyor.
 - Bartın Üniversitesi Yapay Zeka Operatörlüğü 1.sınıf öğrencisiyim. Kyk yurdu öğrenci temsilcisiyim, yapay zeka alanında konferanslar ve etkinlikler düzenleme ve resmi GSB temsilciliğinde sosyal medya yöneticiliği sorumluluğum var. Farklı projelere ve gezilere katılıyorum. Temsilciler konferansında yapım aşamasındaki finansal uygulamamı tanıttım, temsilcilik sayesinde toplu etkinlik koordinatörlüğü ve konferans-konuşmacı atmosferinde güzel deneyimler elde edeceğimi düşünüyorum.
-- Finansal ve sağlık alanlarında Yapay Zeka destekli işlevli araçlar yapmayı ve pazarlamayı planlıyorum.
+- Finansal ve sağlık alanlarında Yapay Zeka destekli işlevli araçlar yapma ve pazarlama hedefimi "SİGHT"ortak başlıklı mobil uygulamalarımı pazarlayarak başlayacağım.
 - Antikor Mühendisliği Uluslararası 2 dilde Sertifikam var ( Antikor yapısı- Antijenin tanınması ve bunları bilgisayar destekli modelleme ile yapımında, Rekombinant üretim,saflaştırma ve kalite kontrolü kapsamında vaka çalışmasını sağlayabiliyorum.
 - ücretsiz Quantum mekaniği ve dolanıklığı alanında sertifikam var kitap ve makalelerle araştırmalar yapıyorum.
 - Nörobilim alanında çalışmalar yapmayı hedefliyorum ve 2.üniversite olarak tıp alanında ilerlemeyi planlıyorum.
 - Yapay Zeka Operatörlüğü bölümündeki hedefim girişmciliğimi doğru rotada derinleştirebilmek ve kazanç sağlayabilmek. Bu okul bana hangi girişimde derinleşmem gerektiği konusunda fikirlerimi netleştiriyor.
----------------------------------------------------------------------------------------------------------------------------------------------------------------------
-Hobilerim
+------------------------------------------------------------------------------------------------------------------------------------------------------------
+Hobilerim - İlgi Alanlarım
 - Alkol çözeltisi-saf su karışımlarıyla farklı her tonda parfüm yapımı sevdiğim hobiler arasında
-- Lightroom photoshop uygulaması ve manzara fotoğrafları çekimi ve düzenlemesi yıllardır kendimi profesyonelleştirdiğim konudur, birkaç manzara fotoğrafımı ödev projesi için güzel sanatlarda resim bölümüne sattım.
-- Tuval boyamada sergilere katıldım 
+- Lightroom photoshop uygulaması ve manzara fotoğrafları çekimi ve düzenlemesi yıllardır kendimi profesyonelleştirdiğim konudur, birkaç manzara fotoğrafımı ödev projesi için güzel sanatlarda resim bölümüne sattım. 
 - İslami ilimler ve bilimsel verilerin paralelliğinde derinleşebilmek kitap yazabilmek ve bu yönde yapay zeka destekli projeler yürütmek yapılacaklar sırasında.
 - Masa tenisi alanında okul grubumla Malatya yarışlarında madalya ve kupa aldım.
-- 
+-Hayatın gerekli her konusunda yatırımcı düşünmek felsefem haline geldi.
+-
+-
 - 
 - 
 - 
