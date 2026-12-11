@@ -1,5 +1,5 @@
-🔷️Yapay Zeka araçları kullanarak web sitesi, mobil uygulama yapımı üzerinde çalışmalar sürdürüyorum. Ana hedefim yapay zekayı dünya üzerinde işlevli şekilde entegre ederek kolaylıklar sağlayabilmek.
-➖️➖️➖️➖️➖️➖️➖️➖️➖️➖️➖️➖️➖️➖️➖️➖️➖️➖️➖️➖️➖️➖️➖️➖️➖️➖️➖️➖️➖️➖️➖️➖️➖️➖️➖️➖️➖️➖️➖️➖️➖️➖️➖️➖️➖️➖️➖️➖️➖️➖️➖️➖️
+🔷️Yapay Zeka araçları kullanarak web sitesi, mobil uygulama yapımı üzerinde çalışmalar sürdürüyorum. Ana hedefim yapay zekayı dünya üzerinde işlevli şekilde entegre ederek kolaylıklar sağlamayı hedefliyorun.
+➖️➖️➖️➖️➖️➖️➖️➖️
 ▫️Malatya Güzel Sanatlar Lisesi Müzik bölümünü 2022 yılında bitirdim, halk merkezinde piyano dersleri verdim.
 ▫️Alanya'da uzun bir süre turistlik işletme yönettim, satış-pazarlama ve gelir-gider sorumluluklarını üstlendim. Farklı dillerden insanları tanıyıp farklı dillerde satış yapabilmeyi öğrendim.
 ▫️e-ticaret Shopify Dropshipping alanında deneyimlerim oldu.
@@ -12,8 +12,7 @@
 ▫️ücretsiz Quantum mekaniği ve dolanıklığı alanında sertifikam var kitap ve makalelerle araştırmalar yapıyorum.
 ▫️Nörobilim alanında çalışmalar yapmayı hedefliyorum ve 2.üniversite olarak tıp alanında ilerlemeyi planlıyorum.
 ▫️Yapay Zeka Operatörlüğü bölümündeki hedefim girişmciliğimi doğru rotada derinleştirebilmek ve kazanç sağlayabilmek.
-➖️➖️➖️➖️➖️➖️➖️➖️➖️➖️➖️➖️➖️➖️➖️➖️➖️➖️➖️➖️➖️➖️➖️➖️➖️➖️
-➖️➖️➖️➖️➖️➖️➖️➖️➖️➖️➖️➖️➖️➖️➖️➖️➖️➖️➖️➖️➖️➖️➖️➖️➖️➖️➖️➖️➖️➖️➖️➖️➖️➖️➖️➖️➖️➖️➖️➖️➖️➖️➖️➖️➖️➖️➖️➖️➖️➖️➖️➖️
+➖️➖️➖️➖️➖️➖️➖️➖️
 Hobilerim - İlgi Alanlarım
 
 ▫️Alkol çözeltisi-saf su karışımlarıyla farklı her tonda parfüm yapımı sevdiğim hobiler arasında
@@ -21,8 +20,7 @@ Hobilerim - İlgi Alanlarım
 ▫️İslami ilimler ve bilimsel verilerin paralelliğinde derinleşebilmek kitap yazabilmek ve bu yönde yapay zeka destekli projeler yürütmek yapılacaklar sırasında.
 ▫️Masa tenisi alanında okul grubumla Malatya yarışlarında madalya ve kupa aldım.
 ▫️Hayatın gerekli her konusunda yatırımcı düşünmek felsefem haline geldi.
-
-➖️➖️➖️➖️➖️➖️➖️➖️➖️➖️➖️➖️➖️➖️➖️➖️➖️➖️➖️➖️➖️➖️➖️➖️➖️➖️➖️➖️➖️➖️➖️➖️➖️➖️➖️➖️➖️➖️➖️➖️➖️➖️➖️➖️➖️➖️➖️➖️➖️➖️➖️➖️➖️➖️➖️➖️➖️➖️➖️➖️➖️➖️➖️➖️➖️➖️➖️➖️➖️➖️➖️➖️➖️➖️➖️➖️➖️➖️
+➖️➖️➖️➖️➖️➖️➖️➖️
 
 
 
