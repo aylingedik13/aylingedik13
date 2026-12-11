@@ -15,10 +15,10 @@
 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------
 Hobilerim
 - Alkol çözeltisi-saf su karışımlarıyla farklı her tonda parfüm yapımı sevdiğim hobiler arasında
-- Lightroom photoshop fotoğraf uygulamasıyla manzara fotoğrafları çekimi ve düzenlemesi yıllardır kendimi profesyonelleştirdiğim konudur.
-- Tuval boyamada sergilere katıldım, resim hobilerim arasında
-- Para yönetiminde, yatırım alanlarında ailemin eğitti hayat felsefesi benim için hobi oldu
+- Lightroom photoshop uygulaması ve manzara fotoğrafları çekimi ve düzenlemesi yıllardır kendimi profesyonelleştirdiğim konudur, birkaç manzara fotoğrafımı ödev projesi için güzel sanatlarda resim bölümüne sattım.
+- Tuval boyamada sergilere katıldım 
 - İslami ilimler ve bilimsel verilerin paralelliğinde derinleşebilmek kitap yazabilmek ve bu yönde yapay zeka destekli projeler yürütmek yapılacaklar sırasında.
+- Masa tenisi alanında okul grubumla Malatya yarışlarında madalya ve kupa aldım.
 - 
 - 
 - 
