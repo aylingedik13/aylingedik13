@@ -5,7 +5,7 @@
 - e-ticaret Shopify Dropshipping alanında deneyimlerim oldu.
 - Binance ve Bybit uygulamalarında kripto işlemleriyle ilgili yatırımlar sağlıyorum zaman skalasında deneyimlerim olasılıksal olarak doğrulayıcı yönünde.
 - Etsy satışlarında yeni girişim aşamasındayım, yurt dışı satış alanında öğrenimlerim gelişiyor.
-- Bartın Üniversitesi Yapay Zeka Operatörlüğü 1.sınıf öğrencisiyim.
+- Bartın Üniversitesi Yapay Zeka Operatörlüğü 1.sınıf öğrencisiyim. Kyk yurdu öğrenci temsilcisiyim, yapay zeka alanında konferanslar ve etkinlikler düzenleme ve resmi GSB temsilciliğinde sosyal medya yöneticiliği sorumluluğum var. Farklı projelere ve gezilere katılıyorum. Temsilciler konferansında yapım aşamasındaki finansal uygulamamı tanıttım, temsilcilik sayesinde toplu etkinlik koordinatörlüğü ve konferans-konuşmacı atmosferinde güzel deneyimler elde edeceğimi düşünüyorum.
 - Finansal ve sağlık alanlarında Yapay Zeka destekli işlevli araçlar yapmayı ve pazarlamayı planlıyorum.
 - Antikor Mühendisliği Uluslararası 2 dilde Sertifikam var ( Antikor yapısı- Antijenin tanınması ve bunları bilgisayar destekli modelleme ile yapımında, Rekombinant üretim,saflaştırma ve kalite kontrolü kapsamında vaka çalışmasını sağlayabiliyorum.
 - ücretsiz Quantum mekaniği ve dolanıklığı alanında sertifikam var kitap ve makalelerle araştırmalar yapıyorum.
