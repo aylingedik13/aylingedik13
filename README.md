@@ -16,7 +16,9 @@
 
 ▫️Finansal ve sağlık alanlarında Yapay Zeka destekli işlevli araçlar yapma ve pazarlama hedefimi "SİGHT"ortak başlıklı mobil uygulamalarımı pazarlayarak başlayacağım.
 
-▫️Antikor Mühendisliği Uluslararası 2 dilde Sertifikam var ( Antikor yapısı- Antijenin tanınması ve bunları bilgisayar destekli modelleme ile yapımında, Rekombinant üretim,saflaştırma ve kalite kontrolü kapsamında vaka çalışmasını sağlayabiliyorum.
+▫️Antikor Mühendisliği Uluslararası 2 dilde sertifikam var ( Antikor yapısı- Antijenin tanınması ve bunları bilgisayar destekli modelleme ile yapımında, Rekombinant üretim,saflaştırma ve kalite kontrolü kapsamında vaka çalışmasını sağlayabiliyorum.)
+
+-İlaç Tasarım Mühendisliği Uluslararası 2 dilde sertifikam var (Moleküllerin veriye dönüştürülmesi, Sanal tarama, Yapay Zeka ile molekül tasarımı, Sentez ve ölçek büyütme, Ar-Ge karar atölyesi konularına hakimim)
 
 ▫️ücretsiz Quantum mekaniği ve dolanıklığı alanında sertifikam var kitap ve makalelerle araştırmalar yapıyorum.
 
