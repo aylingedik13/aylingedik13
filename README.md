@@ -27,7 +27,7 @@
 ▫️Yapay Zeka Operatörlüğü bölümündeki hedefim girişmciliğimi doğru rotada derinleştirebilmek ve kazanç sağlayabilmek.
 
 --------------------------------------------------------------------------------------------------------------------------------------------------------------------
-Hobilerim - İlgi Alanlarım
+Hobilerim /İlgi Alanlarım
 
 ▫️Alkol çözeltisi-saf su karışımlarıyla farklı her tonda parfüm yapımı sevdiğim hobiler arasında
 
