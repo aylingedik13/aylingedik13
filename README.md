@@ -8,7 +8,7 @@
 
 ▫️ Binance ve Bybit uygulamalarında kripto işlemleriyle ilgili yatırımlar sağlıyorum zaman skalasında deneyimlerim olasılıksal olarak doğrulayıcı yönünde.
 
-▫️ Etsy satışlarında yeni girişim aşamasındayım, yurt dışı satış alanında öğrenimlerim gelişiyor.
+▫️ Etsy e-ticaret mağazasında ABD piyasasına telefon kılıfları tasarımlarımı satışa sunuyorum.
 
 ▫️Bartın Üniversitesi Yapay Zeka Operatörlüğü 1.sınıf öğrencisiyim.
 
